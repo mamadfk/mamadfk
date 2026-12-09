@@ -47,7 +47,7 @@
 | پروژه | معرفی کوتاه | تکنولوژی‌ها |
 | :--- | :--- | :--- |
 | [**🧾 محمد فاکتور (Mohammad Factor)**](https://github.com/mamadfk/mohamad_faktor) | نرم‌افزار دسکتاپ حسابداری آفلاین، انبارداری هوشمند، ساخت پکیج ترکیبی (Kit)، صدور فاکتور فروشگاهی (`.itinv` / PDF) و فاکتور رسمی مالیاتی A4 به همراه بکاپ‌گیری ZIP | `Electron` `JavaScript` `HTML/CSS` |
-| [**⚡ Not AI Coder**](https://github.com/mamadfakoor/ai-code-diff-assistant) | افزونه **VS Code** برای تبدیل ساختار و کد پروژه به Context استاندارد، استفاده رایگان در AI Playgroundها و اعمال هوشمند تغییرات (`SEARCH/REPLACE` و Line Operations) | `VS Code API` `TypeScript/JS` |
+| [**⚡ Not AI Coder**](https://github.com/mamadfk/not-ai-coder) | افزونه **VS Code** برای تبدیل ساختار و کد پروژه به Context استاندارد، استفاده رایگان در AI Playgroundها و اعمال هوشمند تغییرات (`SEARCH/REPLACE` و Line Operations) | `VS Code API` `TypeScript/JS` |
 
 ### 🤖 هوش مصنوعی، بینایی ماشین و اتوماسیون
 
