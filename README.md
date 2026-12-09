@@ -2,28 +2,39 @@
 
 # سلام! من محمد رضا فکور هستم 👋
 
-**توسعه‌دهنده نرم‌افزارهای دسکتاپ، وب سه‌بعدی (3D/VR/AR)، ابزارهای اتوماسیون و بینایی ماشین**
+**دانشجوی کارشناسی ارشد هوش مصنوعی • مهندس کامپیوتر و ساخت‌وتولید • توسعه‌دهنده محصول، وب سه‌بعدی و بازی**
 
 [![GitHub](https://img.shields.io/badge/GitHub-mamadfk-181717?style=for-the-badge&logo=github)](https://github.com/mamadfk)
-[![Open Source](https://img.shields.io/badge/Open_Source-Creator-2ea44f?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](https://github.com/mamadfk?tab=repositories)
+[![Pardazar](https://img.shields.io/badge/Pardazar-مدیریت_مالی-00B894?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pardazar.ir/)
+[![Cafe Bazaar](https://img.shields.io/badge/Cafe_Bazaar-Escapers-FF6B00?style=for-the-badge&logo=android&logoColor=white)](https://cafebazaar.ir/app/com.Ariamangames.Escapees)
+[![Telegram](https://img.shields.io/badge/Telegram-@Mrfakoor-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Mrfakoor)
+[![Instagram](https://img.shields.io/badge/Instagram-m.r.fakoor.b-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/m.r.fakoor.b)
 [![Profile Views](https://komarev.com/ghpvc/?username=mamadfk&style=for-the-badge&color=0e75b6)](https://github.com/mamadfk)
 
 </div>
 
 ---
 
-## 👨‍💻 درباره من
+## 👨‍💻 درباره من و مسیر حرفه‌ای
 
-من به ساخت ابزارهای کاربردی، آفلاین و خلاقانه در حوزه‌های مختلف برنامه‌نویسی علاقه دارم؛ از ابزارهای بهره‌وری برای توسعه‌دهندگان و سیستم‌های هوشمند پردازش تصویر و ویدئو تا موتورهای بصری No-Code برای معماری سه‌بعدی در مرورگر:
+مسیر من ترکیبی از **مهندسی ساخت‌وتولید**، **مهندسی کامپیوتر** و **هوش مصنوعی** است؛ همین نگاه چندرشته‌ای باعث شده هم به دنیای کدنویسی و الگوریتم‌ها مسلط باشم و هم به گرافیک سه‌بعدی، فیزیک، طراحی محصول و حل مسائل واقعی کسب‌وکارها علاقه داشته باشم.
 
-- 🖥️ ساخت نرم‌افزارهای دسکتاپ و افزونه‌های **VS Code** با تمرکز بر حریم خصوصی و عملکرد آفلاین
-- 🤖 پیاده‌سازی ابزارهای **بینایی ماشین (Computer Vision)**، جستجوی برداری سریع (**FAISS**) و اتوماسیون چندرسانه‌ای (**FFmpeg**)
-- 🌐 توسعه ابزارهای **سه‌بعدی تحت وب (Web 3D / VR / AR)** با **Babylon.js** و **Pannellum**
-- 📱 طراحی و ساخت اپلیکیشن‌های موبایل با **Flutter**
+- 🎓 **مسیر تحصیلی:** در حال تحصیل در مقطع **کارشناسی ارشد هوش مصنوعی**، دارای مدرک **کارشناسی مهندسی کامپیوتر** و **کاردانی ساخت و تولید**
+- 🚀 **تجربه استارتاپی و تیم‌سازی:** سابقه فعالیت در قالب تیم **آریامن گیمز** (شرکت **توسعه سرگرمی و خلاقیت آریامن فرداد**) در **مرکز نوآوری** و **مرکز رشد فرهنگی پارک علم و فناوری خراسان**. ما به‌عنوان یک تیم پرانرژی از نسل Z و در ابتدای مسیر حرفه‌ای، تجربه ساخت و انتشار بازی **«فراری‌ها (Escapers)»** را رقم زدیم و پس از دوران کرونا تصمیم گرفتیم برای کشف عمیق‌تر مسیرهای تخصصی و کسب تجربه‌های فردی جدید، فعالیت تیمی را متوقف کنیم و هرکدام مسیر حرفه‌ای خودمان را بسازیم.
+- 💡 **تمرکز فعلی:** توسعه اپلیکیشن مدیریت مالی **پردازر**، پژوهش و پیاده‌سازی پروژه‌های **هوش مصنوعی و بینایی ماشین**، ساخت ابزارهای **دسکتاپ آفلاین** و توسعه **محیط‌های سه‌بعدی تحت وب**.
 
 ---
 
-## 🚀 پروژه‌های متن‌باز من
+## 🌟 محصولات منتشرشده (Featured Products)
+
+| محصول | توضیحات | لینک |
+| :--- | :--- | :--- |
+| **💳 پردازر (Pardazar)** | اپلیکیشن مدیریت مالی حرفه‌ای برای مدیریت دقیق‌تر حساب‌ها و امور مالی | [مشاهده وب‌سایت پردازر](https://pardazar.ir/) |
+| **🏎️ بازی موبایلی فراری‌ها (Escapers)** | محصول تیم **آریامن گیمز** با بیش از **۲۸٬۰۰۰ نصب** و امتیاز **۴.۵/۵** در کافه‌بازار؛ بازی رانندگی و تعقیب‌وگریز جهان‌باز با گرافیک 2K، ۹۶ مرحله متنوع، ۲۰ خودرو، حالت چندنفره Wi-Fi و قابلیت‌های ویژه (تک‌چرخ، پرش، اسلوموشن و کنترل تک‌دستی) | [دانلود از کافه‌بازار](https://cafebazaar.ir/app/com.Ariamangames.Escapees) |
+
+---
+
+## 📂 پروژه‌های متن‌باز (Open Source)
 
 ### 🛠️ نرم‌افزارهای دسکتاپ و ابزارهای توسعه‌دهندگان
 
@@ -51,7 +62,18 @@
 
 | پروژه | معرفی کوتاه | تکنولوژی‌ها |
 | :--- | :--- | :--- |
-| [**📱 ارسال پیامک گروهی از اکسل (Excel SMS)**](https://github.com/mamadfk/Bulk-SMS-Software) | اپلیکیشن اندرویدی تمام‌راست‌چین برای خواندن فایل‌های `.xlsx`، نرمال‌سازی خودکار شماره‌های موبایل ایرانی، شخصی‌سازی متن، پشتیبانی از Multi-SIM و تنظیم Cooldown | `Flutter` `Dart` `Material 3` |
+| [**📱 ارسال پیامک گروهی از اکسل (Excel SMS)**](https://github.com/mamadfk/EXCEL_SMS_REPO_NAME) | اپلیکیشن اندرویدی تمام‌راست‌چین برای خواندن فایل‌های `.xlsx`، نرمال‌سازی خودکار شماره‌های موبایل ایرانی، شخصی‌سازی متن، پشتیبانی از Multi-SIM و تنظیم Cooldown | `Flutter` `Dart` `Material 3` |
+
+---
+
+## 🎓 تحصیلات و سوابق اکوسیستمی
+
+| عنوان | جزئیات |
+| :--- | :--- |
+| **🎓 کارشناسی ارشد هوش مصنوعی** | در حال تحصیل |
+| **🎓 کارشناسی مهندسی کامپیوتر** | گرایش نرم‌افزار و سیستم‌های کامپیوتری |
+| **🎓 کاردانی ساخت و تولید** | پایه مهندسی مکانیک، طراحی و ساخت |
+| **🏢 پارک علم و فناوری خراسان** | عضو تیم **آریامن گیمز** (توسعه سرگرمی و خلاقیت آریامن فرداد) — مرکز نوآوری و مرکز رشد فرهنگی |
 
 ---
 
@@ -69,13 +91,12 @@
 
 <div align="center">
 
-<!-- لینک‌های شخصی خودتان را جایگزین # کنید -->
+[![Website](https://img.shields.io/badge/Pardazar-pardazar.ir-00B894?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pardazar.ir/)
+[![Telegram](https://img.shields.io/badge/Telegram-@Mrfakoor-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Mrfakoor)
+[![Instagram](https://img.shields.io/badge/Instagram-m.r.fakoor.b-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/m.r.fakoor.b)
 [![GitHub](https://img.shields.io/badge/GitHub-mamadfk-181717?style=for-the-badge&logo=github)](https://github.com/mamadfk)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#)
-[![Telegram](https://img.shields.io/badge/Telegram-Message-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](#)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
 
 <br />
-<sub>⭐ اگر پروژه‌های من برایتان مفید بود، با دادن Star به ریپوزیتوری‌ها از توسعه آن‌ها حمایت کنید!</sub>
+<sub>⭐ اگر پروژه‌ها یا محصولات من برایتان مفید بود، با دادن Star به ریپوزیتوری‌ها از آن‌ها حمایت کنید!</sub>
 
 </div>
