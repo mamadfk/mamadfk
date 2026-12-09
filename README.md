@@ -51,7 +51,7 @@
 
 | پروژه | معرفی کوتاه | تکنولوژی‌ها |
 | :--- | :--- | :--- |
-| [**📱 ارسال پیامک گروهی از اکسل (Excel SMS)**](https://github.com/mamadfk/EXCEL_SMS_REPO_NAME) | اپلیکیشن اندرویدی تمام‌راست‌چین برای خواندن فایل‌های `.xlsx`، نرمال‌سازی خودکار شماره‌های موبایل ایرانی، شخصی‌سازی متن، پشتیبانی از Multi-SIM و تنظیم Cooldown | `Flutter` `Dart` `Material 3` |
+| [**📱 ارسال پیامک گروهی از اکسل (Excel SMS)**](https://github.com/mamadfk/Bulk-SMS-Software) | اپلیکیشن اندرویدی تمام‌راست‌چین برای خواندن فایل‌های `.xlsx`، نرمال‌سازی خودکار شماره‌های موبایل ایرانی، شخصی‌سازی متن، پشتیبانی از Multi-SIM و تنظیم Cooldown | `Flutter` `Dart` `Material 3` |
 
 ---
 
@@ -62,13 +62,6 @@
 </div>
 
 ---
-
-## 📊 آمار گیت‌هاب
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mamadfk&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mamadfk&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
 
 ---
 
