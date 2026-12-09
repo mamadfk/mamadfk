@@ -1,5 +1,11 @@
 <div align="center" dir="rtl">
 
+<img src="./banner.svg" width="100%" alt="Mohammad Reza Fakoor 3D Matrix Banner" />
+
+<br /><br />
+
+<div align="center" dir="rtl">
+
 # سلام! من محمد رضا فکور هستم 👋
 
 **دانشجوی کارشناسی ارشد هوش مصنوعی • مهندس کامپیوتر و ساخت‌وتولید • توسعه‌دهنده محصول، وب سه‌بعدی و بازی**
@@ -100,3 +106,5 @@
 <sub>⭐ اگر پروژه‌ها یا محصولات من برایتان مفید بود، با دادن Star به ریپوزیتوری‌ها از آن‌ها حمایت کنید!</sub>
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:064e3b,100:00ff9d&height=120&section=footer" width="100%" />

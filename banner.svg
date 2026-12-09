@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" role="img" aria-label="Mohammad Reza Fakoor - AI, 3D &amp; Game Developer">
+  <defs>
+    <!-- پس زمینه تیره سایبری -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#020617" />
+      <stop offset="50%" stop-color="#04181e" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+
+    <!-- گرادیانت قطرات باران ماتریکس -->
+    <linearGradient id="rainGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00ff88" stop-opacity="0" />
+      <stop offset="60%" stop-color="#00e676" stop-opacity="0.55" />
+      <stop offset="92%" stop-color="#69f0ae" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="1" />
+    </linearGradient>
+
+    <linearGradient id="rainGradSoft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00ff88" stop-opacity="0" />
+      <stop offset="65%" stop-color="#00e676" stop-opacity="0.22" />
+      <stop offset="95%" stop-color="#69f0ae" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#b9f6ca" stop-opacity="0.6" />
+    </linearGradient>
+
+    <!-- افکت درخشش نئونی -->
+    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- برش کف سه بعدی -->
+    <clipPath id="floorClip">
+      <rect x="0" y="195" width="1200" height="125" />
+    </clipPath>
+
+    <style>
+      .rain-col {
+        font-family: 'Courier New', Consolas, monospace;
+        font-size: 14px;
+        font-weight: bold;
+        letter-spacing: 2px;
+      }
+      .title {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        font-size: 38px;
+        font-weight: 800;
+        fill: #f8fafc;
+        letter-spacing: 2.5px;
+      }
+      .subtitle {
+        font-family: 'Courier New', Consolas, monospace;
+        font-size: 15px;
+        font-weight: 600;
+        fill: #5eead4;
+        letter-spacing: 1px;
+      }
+      .terminal {
+        font-family: 'Courier New', Consolas, monospace;
+        font-size: 14px;
+        fill: #00ff9d;
+      }
+      .cursor {
+        animation: blink 1s steps(2, start) infinite;
+      }
+      .grid-pulse {
+        animation: pulseGrid 4s ease-in-out infinite;
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes pulseGrid {
+        0%, 100% { opacity: 0.22; }
+        50% { opacity: 0.45; }
+      }
+    </style>
+  </defs>
+
+  <!-- لایه ۱: پس‌زمینه -->
+  <rect width="1200" height="320" fill="url(#bgGrad)" rx="12" />
+
+  <!-- لایه ۲: گرید سه بعدی پرسپکتیو در پایین -->
+  <g clip-path="url(#floorClip)" class="grid-pulse" stroke="#00f5d4" stroke-width="1">
+    <!-- خطوط عمودی همگرا به نقطه گریز -->
+    <line x1="600" y1="110" x2="-300" y2="320" />
+    <line x1="600" y1="110" x2="-100" y2="320" />
+    <line x1="600" y1="110" x2="100" y2="320" />
+    <line x1="600" y1="110" x2="260" y2="320" />
+    <line x1="600" y1="110" x2="400" y2="320" />
+    <line x1="600" y1="110" x2="510" y2="320" />
+    <line x1="600" y1="110" x2="600" y2="320" />
+    <line x1="600" y1="110" x2="690" y2="320" />
+    <line x1="600" y1="110" x2="800" y2="320" />
+    <line x1="600" y1="110" x2="940" y2="320" />
+    <line x1="600" y1="110" x2="1100" y2="320" />
+    <line x1="600" y1="110" x2="1300" y2="320" />
+    <line x1="600" y1="110" x2="1500" y2="320" />
+    <!-- خطوط افقی افق -->
+    <line x1="0" y1="196" x2="1200" y2="196" stroke-width="1.5" />
+    <line x1="0" y1="208" x2="1200" y2="208" />
+    <line x1="0" y1="224" x2="1200" y2="224" />
+    <line x1="0" y1="244" x2="1200" y2="244" />
+    <line x1="0" y1="270" x2="1200" y2="270" />
+    <line x1="0" y1="302" x2="1200" y2="302" />
+  </g>
+
+  <!-- لایه ۳: باران ماتریکسی -->
+  <g class="rain-col">
+    <text x="35" y="0" fill="url(#rainGrad)">1<tspan x="35" dy="18">0</tspan><tspan x="35" dy="18">A</tspan><tspan x="35" dy="18">I</tspan><tspan x="35" dy="18">1</tspan><tspan x="35" dy="18">0</tspan><tspan x="35" dy="18">F</tspan><tspan x="35" dy="18">9</tspan><tspan x="35" dy="18">1</tspan><tspan x="35" dy="18">0</tspan>
+      <animateTransform attributeName="transform" type="translate" from="0 -210" to="0 340" dur="5.2s" begin="-1.2s" repeatCount="indefinite" />
+    </text>
+    <text x="85" y="0" fill="url(#rainGrad)">0<tspan x="85" dy="18">1</tspan><tspan x="85" dy="18">3</tspan><tspan x="85" dy="18">D</tspan><tspan x="85" dy="18">0</tspan><tspan x="85" dy="18">1</tspan><tspan x="85" dy="18">X</tspan><tspan x="85" dy="18">7</tspan><tspan x="85" dy="18">C</tspan><tspan x="85" dy="18">1</tspan>
+      <animateTransform attributeName="transform" type="translate" from="0 -210" to="0 340" dur="6.8s" begin="-4.1s" repeatCount="indefinite" />
+    </text>
+    <text x="145" y="0" fill="url(#rainGradSoft)">C<tspan x="145" dy="18">V</tspan><tspan x="145" dy="18">0</tspan><tspan x="145" dy="18">1</tspan><tspan x="145" dy="18">1</tspan><tspan x="145" dy="18">0</tspan><tspan x="145" dy="18">E</tspan><tspan x="145" dy="18">4</tspan><tspan x="145" dy="18">0</tspan><tspan x="145" dy="18">1</tspan>
+      <animateTransform attributeName="transform" type="translate" from="0 -210" to="0 340" dur="4.6s" begin="-0.5s" repeatCount="indefinite" />
+    </text>
+    <text x="225" y="0" fill="url(#rainGrad)">1<tspan x="225" dy="18">1</tspan><tspan x="225" dy="18">0</tspan><tspan x="225" dy="18">A</tspan><tspan x="225" dy="18">R</tspan><tspan x="225" dy="18">1</tspan><tspan x="225" dy="18">0</tspan><tspan x="225" dy="18">8</tspan><tspan x="225" dy="18">F</tspan><tspan x="225" dy="18">0</tspan>
+      <animateTransform attributeName="transform" type="translate" from="0 -210" to="0 340" dur="5.9s" begin="-3.0s" repeatCount="indefinite" />
+    </text>
+    <text x="310" y="0" fill="url(#rainGradSoft)">0<tspan x="310" dy="18">1</tspan><tspan x="310" dy="18">P</tspan><tspan x="310" dy="18">Y</tspan><tspan x="310" dy="18">0</tspan><tspan x="310" dy="18">1</tspan><tspan x="310" dy="18">1</tspan><tspan x="310" dy="18">0</tspan><tspan x="310" dy="18">A</tspan><tspan x="310" dy="18">1</tspan>
+      <animateTransform attributeName="transform" type="translate" from="0 -210" to="0 340" dur="7.2s" begin="-2.2s" repeatCount="indefinite" />
+    </text>
+    <text x="410" y="0" fill="url(#rainGradSoft)">1<tspan x="410" dy="18">0</tspan><tspan x="410" dy="18">1</tspan><tspan x="410" dy="18">0</tspan><tspan x="410" dy="18">M</tspan><tspan x="410" dy="18">L</tspan><tspan x="410" dy="18">1</tspan><tspan x="410" dy="18">0</tspan><tspan x="410" dy="18">5</tspan><tspan x="410" dy="18">1</tspan>
+      <animateTransform attributeName="transform" type="translate" from="0 -210" to="0 340" dur="5.5s" begin="-4.8s" repeatCount="indefinite" />
+    </text>
+    <text x="515" y="0" fill="url(#rainGradSoft)">0<tspan x="515" dy="18">1</tspan><tspan x="515" dy="18">0</tspan><tspan x="515" dy="18">1</tspan><tspan x="515" dy="18">G</tspan><tspan x="515" dy="18">L</tspan><tspan x="515" dy="18">0</tspan><tspan x="515" dy="18">1</tspan><tspan x="515" dy="18">B</tspan><tspan x="515" dy="18">0</tspan>
+      <animateTransform attributeName="transform" type="translate" from="0 -210" to="0 340" dur="6.4s" begin="-1.7s" repeatCount="indefinite" />
+    </text>
+    <text x="640" y="0" fill="url(#rainGradSoft)">1<tspan x="640" dy="18">0</tspan><tspan x="640" dy="18">J</tspan><tspan x="640" dy="18">S</tspan><tspan x="640" dy="18">1</tspan><tspan x="640" dy="18">0</tspan><tspan x="640" dy="18">0</tspan><tspan x="640" dy="18">1</tspan><tspan x="640" dy="18">9</tspan><tspan x="640" dy="18">1</tspan>
+      <animateTransform attributeName="transform" type="translate" from="0 -210" to="0 340" dur="5.0s" begin="-3.6s" repeatCount="indefinite" />
+    </text>
+    <text x="760" y="0" fill="url(#rainGradSoft)">0<tspan x="760" dy="18">1</tspan><tspan x="760" dy="18">0</tspan><tspan x="760" dy="18">1</tspan><tspan x="760" dy="18">V</tspan><tspan x="760" dy="18">R</tspan><tspan x="760" dy="18">1</tspan><tspan x="760" dy="18">0</tspan><tspan x="760" dy="18">3</tspan><tspan x="760" dy="18">0</tspan>
+      <animateTransform attributeName="transform" type="translate" from="0 -210" to="0 340" dur="6.9s" begin="-0.9s" repeatCount="indefinite" />
+    </text>
+    <text x="875" y="0" fill="url(#rainGradSoft)">1<tspan x="875" dy="18">1</tspan><tspan x="875" dy="18">0</tspan><tspan x="875" dy="18">F</tspan><tspan x="875" dy="18">A</tspan><tspan x="875" dy="18">I</tspan><tspan x="875" dy="18">S</tspan><tspan x="875" dy="18">S</tspan><tspan x="875" dy="18">0</tspan><tspan x="875" dy="18">1</tspan>
+      <animateTransform attributeName="transform" type="translate" from="0 -210" to="0 340" dur="5.7s" begin="-2.7s" repeatCount="indefinite" />
+    </text>
+    <text x="970" y="0" fill="url(#rainGrad)">0<tspan x="970" dy="18">1</tspan><tspan x="970" dy="18">C</tspan><tspan x="970" dy="18">N</tspan><tspan x="970" dy="18">N</tspan><tspan x="970" dy="18">1</tspan><tspan x="970" dy="18">0</tspan><tspan x="970" dy="18">7</tspan><tspan x="970" dy="18">1</tspan><tspan x="970" dy="18">0</tspan>
+      <animateTransform attributeName="transform" type="translate" from="0 -210" to="0 340" dur="4.8s" begin="-1.5s" repeatCount="indefinite" />
+    </text>
+    <text x="1055" y="0" fill="url(#rainGrad)">1<tspan x="1055" dy="18">0</tspan><tspan x="1055" dy="18">3</tspan><tspan x="1055" dy="18">D</tspan><tspan x="1055" dy="18">1</tspan><tspan x="1055" dy="18">0</tspan><tspan x="1055" dy="18">E</tspan><tspan x="1055" dy="18">2</tspan><tspan x="1055" dy="18">0</tspan><tspan x="1055" dy="18">1</tspan>
+      <animateTransform attributeName="transform" type="translate" from="0 -210" to="0 340" dur="6.1s" begin="-4.3s" repeatCount="indefinite" />
+    </text>
+    <text x="1145" y="0" fill="url(#rainGrad)">0<tspan x="1145" dy="18">1</tspan><tspan x="1145" dy="18">A</tspan><tspan x="1145" dy="18">I</tspan><tspan x="1145" dy="18">0</tspan><tspan x="1145" dy="18">1</tspan><tspan x="1145" dy="18">0</tspan><tspan x="1145" dy="18">1</tspan><tspan x="1145" dy="18">F</tspan><tspan x="1145" dy="18">1</tspan>
+      <animateTransform attributeName="transform" type="translate" from="0 -210" to="0 340" dur="5.3s" begin="-2.1s" repeatCount="indefinite" />
+    </text>
+  </g>
+
+  <!-- لایه ۴: مکعب سه بعدی وایرفریم چپ -->
+  <g filter="url(#neonGlow)" opacity="0.85">
+    <circle cx="155" cy="160" r="74" fill="none" stroke="#00f5d4" stroke-width="1" stroke-dasharray="8 6" opacity="0.45">
+      <animateTransform attributeName="transform" type="rotate" from="360 155 160" to="0 155 160" dur="20s" repeatCount="indefinite" />
+    </circle>
+    <g stroke="#00ff9d" stroke-width="1.8" fill="rgba(0, 255, 157, 0.05)">
+      <polygon points="155,105 203,132 203,188 155,215 107,188 107,132" />
+      <line x1="155" y1="160" x2="155" y2="215" />
+      <line x1="155" y1="160" x2="203" y2="132" />
+      <line x1="155" y1="160" x2="107" y2="132" />
+      <animateTransform attributeName="transform" type="rotate" from="0 155 160" to="360 155 160" dur="16s" repeatCount="indefinite" />
+    </g>
+    <polygon points="155,134 181,160 155,186 129,160" fill="none" stroke="#38bdf8" stroke-width="1.5">
+      <animateTransform attributeName="transform" type="rotate" from="360 155 160" to="0 155 160" dur="9s" repeatCount="indefinite" />
+    </polygon>
+  </g>
+
+  <!-- لایه ۵: مکعب سه بعدی وایرفریم راست -->
+  <g filter="url(#neonGlow)" opacity="0.85">
+    <circle cx="1045" cy="160" r="74" fill="none" stroke="#00f5d4" stroke-width="1" stroke-dasharray="8 6" opacity="0.45">
+      <animateTransform attributeName="transform" type="rotate" from="0 1045 160" to="360 1045 160" dur="20s" repeatCount="indefinite" />
+    </circle>
+    <g stroke="#00ff9d" stroke-width="1.8" fill="rgba(0, 255, 157, 0.05)">
+      <polygon points="1045,105 1093,132 1093,188 1045,215 997,188 997,132" />
+      <line x1="1045" y1="160" x2="1045" y2="215" />
+      <line x1="1045" y1="160" x2="1093" y2="132" />
+      <line x1="1045" y1="160" x2="997" y2="132" />
+      <animateTransform attributeName="transform" type="rotate" from="360 1045 160" to="0 1045 160" dur="16s" repeatCount="indefinite" />
+    </g>
+    <polygon points="1045,134 1071,160 1045,186 1019,160" fill="none" stroke="#38bdf8" stroke-width="1.5">
+      <animateTransform attributeName="transform" type="rotate" from="0 1045 160" to="360 1045 160" dur="9s" repeatCount="indefinite" />
+    </polygon>
+  </g>
+
+  <!-- لایه ۶: کارت مرکزی عنوان -->
+  <rect x="275" y="72" width="650" height="176" rx="16" fill="rgba(2, 8, 18, 0.78)" stroke="#00ff9d" stroke-opacity="0.38" stroke-width="1.5" />
+
+  <text x="600" y="132" text-anchor="middle" class="title" filter="url(#neonGlow)">MOHAMMAD REZA FAKOOR</text>
+  <text x="600" y="168" text-anchor="middle" class="subtitle">AI M.Sc. Student  •  3D Web &amp; Game Dev  •  Open Source</text>
+  <text x="600" y="210" text-anchor="middle" class="terminal">&gt; status: building_ai_vision &amp; 3d_worlds <tspan class="cursor">_</tspan></text>
+
+  <!-- لایه ۷: خط لیزر اسکن متحرک -->
+  <rect x="0" y="0" width="1200" height="2" fill="#00ff9d" opacity="0.22">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="0 320" dur="4.5s" repeatCount="indefinite" />
+  </rect>
+</svg>
